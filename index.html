@@ -1,0 +1,31 @@
+9 ظف<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>8 Ball Billiards Classic</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://unpkg.com/three@0.128.0/build/three.module.js",
+                "lil-gui": "https://unpkg.com/lil-gui@0.16.0/dist/lil-gui.esm.min.js"
+            }
+        }
+    </script>
+    <script type="module" src="main.js"></script>
+</head>
+<body>
+    <div id="game-container">
+        <div id="loading-screen">
+            <div class="progress-container">
+                <div id="progress-bar"></div>
+            </div>
+        </div>
+        <div id="main-menu">
+            <button id="image-btn" class="game-btn"></button>
+            <button id="start-btn" class="game-btn"></button>
+            <button id="settings-btn" class="game-btn"></button>
+        </div>
+    </div>
+</body>
+</html>
